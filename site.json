@@ -1,0 +1,107 @@
+{
+  "_ayuda": "EDITE SOLO ESTE ARCHIVO con sus datos reales y luego ejecute: python build.py",
+  "marca": "Agua Total CR",
+  "eslogan": "Detección de fugas, fontanería e instalación de tanques",
+  "url": "https://aguatotalcr.github.io/webpage",
+  "telefono": "+50660279881",
+  "telefono_visible": "6027-9881",
+  "whatsapp": "50660279881",
+  "correo": "aguatotalcr@gmail.com",
+  "direccion_zona": "San José, Costa Rica",
+  "provincia": "San José",
+  "pais": "CR",
+  "zonas": ["San José", "Escazú", "Santa Ana", "Heredia", "Alajuela", "Cartago", "Curridabat", "Moravia", "Toda el Area Metropolitana y Fuera del GAM"],
+  "horario": "Lunes a sábado 7:00 a.m. – 6:00 p.m. · Emergencias por WhatsApp",
+  "anios_experiencia": "17",
+  "formulario_web3forms_key": "",
+  "facebook": "",
+  "instagram": "",
+  "tiktok": "",
+  "google_verificacion": "",
+  "servicios": [
+    {
+      "slug": "deteccion-de-fugas-de-agua",
+      "nombre": "Detección de fugas de agua",
+      "icono": "💧",
+      "resumen": "Localizamos fugas ocultas sin romper de más, con equipo electrónico de escucha y medición.",
+      "descripcion": "Si su recibo de agua subió sin explicación, hay manchas de humedad o escucha correr el agua con todo cerrado, probablemente tiene una fuga oculta. Detectamos el punto exacto con equipos no invasivos para que rompa lo mínimo y repare solo donde es necesario.",
+      "puntos": ["Prueba de medidor para confirmar la fuga", "Localización exacta bajo piso, pared o jardín", "Informe con ubicación y recomendación de reparación", "Atención a casas, condominios, comercios e industrias"],
+      "faq": [
+        ["¿Cómo sé si tengo una fuga de agua oculta?", "Señales comunes: aumento fuerte del recibo, medidor que gira con todas las llaves cerradas, manchas de humedad, pisos que se levantan o presión baja."],
+        ["¿Hay que romper para detectar la fuga?", "No. La detección se hace con equipo electrónico sin romper. Solo se abre el punto exacto cuando se va a reparar."]
+      ]
+    },
+    {
+      "slug": "fontaneria",
+      "nombre": "Fontanería",
+      "icono": "🔧",
+      "resumen": "Reparación e instalación de tuberías, llaves, sanitarios, bombas y más.",
+      "descripcion": "Resolvemos problemas de fontanería residencial y comercial: tuberías rotas, drenajes, sanitarios, lavatorios, duchas, bombas de agua y nuevas instalaciones, con materiales de calidad y trabajo garantizado.",
+      "puntos": ["Reparación de tuberías y cambio de llaves", "Instalación de sanitarios, duchas y lavatorios", "Bombas de agua y presurizadores", "Instalaciones nuevas y remodelaciones"],
+      "faq": [
+        ["¿Atienden emergencias de fontanería?", "Sí, escríbanos por WhatsApp y coordinamos la visita lo más pronto posible."],
+        ["¿Dan garantía por el trabajo?", "Sí, todos los trabajos incluyen garantía. Consulte las condiciones al solicitar su cotización."]
+      ]
+    },
+    {
+      "slug": "instalacion-tanques-agua-potable",
+      "nombre": "Instalación de tanques de agua potable",
+      "icono": "🛢️",
+      "resumen": "Instalación de tanques y cisternas para tener reserva de agua en su hogar o negocio.",
+      "descripcion": "Instalamos tanques de agua potable elevados o sobre piso con su base, tubería, flotador, válvulas y conexión a la red, dejando el sistema funcionando y probado para que nunca le falte agua.",
+      "puntos": ["Asesoría sobre capacidad y ubicación", "Base, conexiones, flotador y válvulas", "Conexión a red y a bomba si se requiere", "Prueba de funcionamiento y entrega"],
+      "faq": [
+        ["¿Qué capacidad de tanque necesito?", "Depende del número de personas y del consumo. Como referencia, se estima de 150 a 200 litros por persona por día; le asesoramos sin costo."],
+        ["¿Instalan el tanque que yo compre?", "Sí, instalamos tanques que usted ya tenga o le orientamos para elegir uno."]
+      ]
+    },
+    {
+      "slug": "instalacion-tanques-agua-caliente",
+      "nombre": "Instalación de tanques de agua caliente",
+      "icono": "🔥",
+      "resumen": "Instalación de calentadores y tanques de agua caliente eléctricos, solares o de paso.",
+      "descripcion": "Instalamos y conectamos sistemas de agua caliente con tuberías adecuadas, válvulas de seguridad y conexión eléctrica o solar, para que disfrute agua caliente de forma segura y eficiente.",
+      "puntos": ["Calentadores eléctricos, de paso y solares", "Tubería apropiada para agua caliente", "Válvulas de seguridad y alivio de presión", "Revisión y mantenimiento de equipos existentes"],
+      "faq": [
+        ["¿Cada cuánto se da mantenimiento a un tanque de agua caliente?", "Se recomienda una revisión al menos una vez al año para prolongar su vida útil y evitar fallas."],
+        ["¿Puedo instalar agua caliente en una casa ya construida?", "Sí. Evaluamos el recorrido de tuberías para instalarlo con la menor obra posible."]
+      ]
+    },
+    {
+      "slug": "mantenimiento-de-aceras",
+      "nombre": "Mantenimiento de aceras",
+      "icono": "🧱",
+      "resumen": "Reparación, nivelación y limpieza de aceras para cumplir y evitar accidentes.",
+      "descripcion": "Reparamos aceras agrietadas, hundidas o levantadas por raíces y fugas. Dejamos una superficie segura y uniforme, ayudándole a cumplir con el mantenimiento que exige la municipalidad.",
+      "puntos": ["Reparación de grietas y hundimientos", "Reposición de losas dañadas", "Corrección de desniveles", "Acabados antideslizantes"],
+      "faq": [
+        ["¿Los dueños deben mantener la acera frente a su propiedad?", "En Costa Rica, la ley asigna a los propietarios la responsabilidad del mantenimiento de la acera frente a su inmueble. Confirme detalles con su municipalidad."],
+        ["¿Cuánto tarda reparar una acera?", "Depende del tamaño y del tiempo de fraguado, pero la mayoría de los trabajos se resuelven en pocos días."]
+      ]
+    },
+    {
+      "slug": "limpieza-de-hongos",
+      "nombre": "Limpieza de hongos",
+      "icono": "🧽",
+      "resumen": "Eliminación de hongos, moho y limo en paredes, techos, aceras y fachadas.",
+      "descripcion": "Eliminamos hongos, moho y manchas negras de paredes, techos, aceras, patios y fachadas con lavado a presión y productos adecuados, y le damos recomendaciones para evitar que vuelvan.",
+      "puntos": ["Lavado a presión de superficies exteriores", "Tratamiento contra moho y humedad", "Fachadas, techos, muros y pisos", "Recomendaciones de prevención"],
+      "faq": [
+        ["¿Por qué aparecen hongos en las paredes?", "Casi siempre por humedad: filtraciones, fugas o falta de ventilación. Por eso también revisamos el origen de la humedad."],
+        ["¿Los hongos vuelven después de limpiar?", "Si no se corrige la causa de humedad, pueden regresar. Aplicamos tratamiento preventivo y le orientamos."]
+      ]
+    },
+    {
+      "slug": "destaqueos",
+      "nombre": "Destaqueos",
+      "icono": "🚽",
+      "resumen": "Destape de drenajes, cañerías, sanitarios y tuberías obstruidas.",
+      "descripcion": "Destapamos cañerías, desagües, sanitarios, fregaderos y tuberías pluviales con equipo mecánico, sin dañar sus instalaciones, y le indicamos cómo evitar nuevas obstrucciones.",
+      "puntos": ["Destape de sanitarios, fregaderos y duchas", "Limpieza de cajas de registro y trampas de grasa", "Destape de tubería principal", "Atención rápida de emergencias"],
+      "faq": [
+        ["¿Usan químicos para destapar?", "Preferimos el equipo mecánico, que es más seguro para sus tuberías y para el ambiente."],
+        ["¿Qué hago si el drenaje se devuelve?", "Deje de usar los servicios sanitarios y escríbanos por WhatsApp; atendemos con prioridad."]
+      ]
+    }
+  ]
+}
